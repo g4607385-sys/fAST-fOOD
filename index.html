@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlameBite | Zamonaviy Fast-Food Restorani</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-fire-flame-curved"></i>
+                <span>Flame<span>Bite</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#featured" class="nav-item">Hitlar</a>
+                <a href="#menu" class="nav-item">Menu</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#contact" class="nav-item">Contact</a>
+                <button class="btn btn-outline mobile-auth-btn" id="mobileAuthBtn">Login / Register</button>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-outline desktop-auth-btn" id="openAuthBtn">
+                    <i class="fa-regular fa-user"></i> <span id="userDisplay">Login / Register</span>
+                </button>
+                <button class="cart-btn" id="openCartBtn" aria-label="Savatcha">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Menyu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <span class="badge-tag"><i class="fa-solid fa-bolt"></i> 25 daqiqada issiq yetkazib berish!</span>
+                <h1>Haqiqiy Olovda Pishgan <span class="gradient-text">Mazali Ta'm!</span></h1>
+                <p>Eng sara go'sht, yangi uzilgan sabzavotlar va maxsus souslar uyg'unligi. Har bir tishlamda unutilmas lazzatni his eting.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary btn-lg">
+                        Order Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#featured" class="btn btn-glass btn-lg">
+                        <i class="fa-solid fa-fire"></i> Top Taomlar
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>40+</h3>
+                        <p>Xil Taomlar</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>15K+</h3>
+                        <p>Mamnun Mijozlar</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>4.9 <i class="fa-solid fa-star"></i></h3>
+                        <p>Reyting Baho</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="floating-card card-top">
+                    <i class="fa-solid fa-fire"></i>
+                    <div>
+                        <strong>100% Halol</strong>
+                        <span>Yangi mahsulotlar</span>
+                    </div>
+                </div>
+                <div class="hero-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="Double Cheese Burger" class="hero-main-img">
+                </div>
+                <div class="floating-card card-bottom">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div>
+                        <strong>Bepul Yetkazish</strong>
+                        <span>100 000 so'mdan oshsa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CAROUSEL (SLIDER) SECTION ================= -->
+    <section class="carousel-section section-padding" id="featured">
+        <div class="container">
+            <div class="section-header reveal">
+                <div>
+                    <span class="sub-title">Eng Ko'p Sotilganlar</span>
+                    <h2>Hafta <span class="highlight">Hitlari</span></h2>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prevSlide" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn" id="nextSlide" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper reveal" id="carouselWrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- JS orqali dinamik to'ldiriladi -->
+                </div>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- ================= MENU SECTION (40+ ITEMS) ================= -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="sub-title">Bizning Menyu</span>
+                <h2>Ishtahaochar <span class="highlight">Fast-Food</span> To'plami</h2>
+                <p>O'zingizga yoqqan kategoriyani tanlang va bir zumda buyurtma bering</p>
+            </div>
+
+            <!-- Search & Category Filters -->
+            <div class="menu-controls reveal">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Taom nomini qidiring...">
+                </div>
+                <div class="category-filters" id="categoryFilters">
+                    <button class="filter-btn active" data-category="All">Barchasi (40)</button>
+                    <button class="filter-btn" data-category="Burger">Burger</button>
+                    <button class="filter-btn" data-category="Pizza">Pizza</button>
+                    <button class="filter-btn" data-category="Hot-Dog">Hot-Dog</button>
+                    <button class="filter-btn" data-category="Lavash">Lavash</button>
+                    <button class="filter-btn" data-category="Sandwich">Sandwich</button>
+                    <button class="filter-btn" data-category="Fries">Fries</button>
+                    <button class="filter-btn" data-category="Nuggets">Nuggets</button>
+                    <button class="filter-btn" data-category="Drinks">Drinks</button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- 40 ta mahsulot JS orqali dinamik yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about-section section-padding" id="about">
+        <div class="container about-container">
+            <div class="about-images reveal">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="Oshpazlar" class="about-img-1">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="Issiq Pitsa" class="about-img-2">
+                <div class="experience-badge">
+                    <span>10+</span>
+                    <p>Yillik Tajriba</p>
+                </div>
+            </div>
+            <div class="about-content reveal">
+                <span class="sub-title">Biz Haqimizda</span>
+                <h2>Nega Aynan <span class="highlight">FlameBite</span> Tanlanadi?</h2>
+                <p>Biz 2016-yildan beri mijozlarimizga eng sifatli va mazali fast-food taomlarini taqdim etib kelmoqdamiz. Har bir burger kotleti 100% tabiiy mol va tovuq go'shtidan tayyorlanadi, nonlarimiz esa har tong yangi yopiladi.</p>
+                <div class="about-features">
+                    <div class="feature-box">
+                        <i class="fa-solid fa-leaf"></i>
+                        <div>
+                            <h4>Yangi Mahsulotlar</h4>
+                            <p>Har kuni fermadan keltiriladigan sarxil sabzavotlar va go'sht.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-fire-burner"></i>
+                        <div>
+                            <h4>Maxsus Retsept</h4>
+                            <p>Bosh oshpazlarimiz tomonidan yaratilgan sirli va betakror souslar.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-stopwatch"></i>
+                        <div>
+                            <h4>Tezkor Kuryerlar</h4>
+                            <p>Termo-sumkalarda taomingizni qaynoq holda eshigingizgacha yetkazamiz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="contact-box reveal">
+                <div class="contact-info">
+                    <span class="sub-title">Aloqa</span>
+                    <h2>Savol Yoki Takliflaringiz Bormi?</h2>
+                    <p>Biz bilan bog'laning yoki eng yaqin filialimizga tashrif buyuring!</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Toshkent sh., Amir Temur shoh ko'chasi, 45-uy</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+998 (71) 200-45-45</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Har kuni: 09:00 dan 03:00 gacha</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="tel" placeholder="Telefon raqamingiz (+998...)" required>
+                    <textarea rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Xabar Yuborish <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+                    <span>Flame<span>Bite</span></span>
+                </a>
+                <p>Olovli ta'm va tezkor xizmat uyg'unligi. Shahardagi eng mazali burger, lavash va pitsalar maskani.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Bo'limlar</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#featured">Hafta Hitlari</a></li>
+                    <li><a href="#menu">To'liq Menyu</a></li>
+                    <li><a href="#about">Biz Haqimizda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#menu" onclick="filterFromFooter('Burger')">Burgerlar</a></li>
+                    <li><a href="#menu" onclick="filterFromFooter('Pizza')">Pitsalar</a></li>
+                    <li><a href="#menu" onclick="filterFromFooter('Lavash')">Lavashlar</a></li>
+                    <li><a href="#menu" onclick="filterFromFooter('Drinks')">Ichimliklar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Call-Markaz</h4>
+                <p class="hotline"><i class="fa-solid fa-headset"></i> 1154</p>
+                <p>info@flamebite.uz</p>
+                <p>Toshkent, O'zbekiston</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FlameBite Fast-Food. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- ================= SHOPPING CART DRAWER ================= -->
+    <div class="overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Savatchangiz</h3>
+            <button class="close-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItemsContainer">
+            <!-- Savatcha mahsulotlari JS orqali qo'shiladi -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary-row">
+                <span>Yetkazib berish:</span>
+                <span id="deliveryFee">15 000 so'm</span>
+            </div>
+            <div class="cart-summary-row total">
+                <span>Jami summa:</span>
+                <span id="cartTotal">0 so'm</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">
+                Checkout (Buyurtma berish) <i class="fa-solid fa-check-circle"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ================= LOGIN / REGISTER MODAL ================= -->
+    <div class="modal-backdrop" id="authModal">
+        <div class="modal-card">
+            <button class="close-btn modal-close" id="closeAuthBtn"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="loginTabBtn">Kirish (Login)</button>
+                <button class="auth-tab" id="registerTabBtn">Ro'yxatdan o'tish</button>
+            </div>
+
+            <!-- Login Form -->
+            <form class="auth-form active" id="loginForm" novalidate>
+                <h3>Xush Kelibsiz!</h3>
+                <p class="auth-subtitle">Hisobingizga kirib tezroq buyurtma bering</p>
+                
+                <div class="form-group">
+                    <label>Email manzil</label>
+                    <div class="input-icon">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="loginEmail" placeholder="example@mail.com">
+                    </div>
+                    <small class="error-msg" id="loginEmailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Parol</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="loginPassword" placeholder="Kamida 6 ta belgi">
+                    </div>
+                    <small class="error-msg" id="loginPasswordError"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Tizimga Kirish</button>
+            </form>
+
+            <!-- Register Form -->
+            <form class="auth-form" id="registerForm" novalidate>
+                <h3>Yangi Hisob Yaratish</h3>
+                <p class="auth-subtitle">Bonuslar va chegirmalarga ega bo'ling</p>
+
+                <div class="form-group">
+                    <label>To'liq ismingiz</label>
+                    <div class="input-icon">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="regName" placeholder="Alisher Valiyev">
+                    </div>
+                    <small class="error-msg" id="regNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Email manzil</label>
+                    <div class="input-icon">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="regEmail" placeholder="example@mail.com">
+                    </div>
+                    <small class="error-msg" id="regEmailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Telefon raqam</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-phone"></i>
+                        <input type="tel" id="regPhone" placeholder="+998901234567">
+                    </div>
+                    <small class="error-msg" id="regPhoneError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Parol</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="regPassword" placeholder="Kamida 6 ta belgi">
+                    </div>
+                    <small class="error-msg" id="regPasswordError"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Ro'yxatdan O'tish</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= CHECKOUT SUCCESS MODAL ================= -->
+    <div class="modal-backdrop" id="checkoutModal">
+        <div class="modal-card checkout-success">
+            <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3>Buyurtmangiz Qabul Qilindi!</h3>
+            <p id="checkoutSummaryText">Buyurtma raqami: #FB-2026. Kuryerimiz 25 daqiqa ichida yetib boradi.</p>
+            <button class="btn btn-primary" id="closeCheckoutBtn">Ajoyib!</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Custom JS -->
+    <script src="./app.js"></script>
+</body>
+</html>
+
+
+
+</body>
+</html>
